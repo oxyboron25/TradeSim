@@ -207,21 +207,6 @@ DJANGO_DEBUG=False docker compose -f docker-compose.yml up -d
 # Scale workers
 docker compose up -d --scale celery_worker=4
 ```
-
-## Resume Bullet Points
-
-> **TradeSim – Virtual Stock Trading Platform** (Django • PostgreSQL • Redis • Celery • Docker)
->
-> * Architected and developed a full-stack virtual stock trading platform with a transaction-safe trading engine, REST APIs, and normalized PostgreSQL schema supporting portfolio management and historical trade tracking across 8 micro-apps.
->
-> * Engineered scalable backend infrastructure using Redis caching (60s TTL) and Celery background workers to synchronize live Yahoo Finance market data, compute portfolio analytics, and optimize external API usage with rate-limited batch fetching.
->
-> * Implemented ACID-compliant trade execution with row-level locking (`select_for_update`) preventing race conditions, an average-cost-basis calculation engine, and daily portfolio snapshot automation generating historical performance data.
->
-> * Designed a service-layer architecture separating business logic from Django views, enabling independent testing of trading, portfolio, and analytics services and reuse across API endpoints and Celery tasks.
->
-> * Deployed via Docker Compose with PostgreSQL 16, Redis 7, Nginx reverse proxy, and 4 Gunicorn workers.
-
 ## Future Work
 
 - WebSocket real-time price updates
