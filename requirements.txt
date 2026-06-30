@@ -1,0 +1,12 @@
+django>=5.0,<5.1
+djangorestframework>=3.15
+djangorestframework-simplejwt>=5.3
+psycopg2-binary>=2.9
+celery>=5.3
+redis>=5.0
+django-redis>=5.4
+gunicorn>=22.0
+django-cors-headers>=4.3
+drf-spectacular>=0.27
+yfinance>=0.2
+requests>=2.31
